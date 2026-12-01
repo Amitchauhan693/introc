@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          introcuction clothing
+          introduction clothing website
         </a>
       </header>
     </div>
